@@ -2,7 +2,7 @@
 
 ## 1. Contexte et Objectif du Projet
 
-Le client, un grossiste en produits électroniques, souhaite optimiser la gestion de ses stocks pour réduire les ruptures et limiter le surstockage. Cela affecte directement ses coûts d'inventaire et sa rentabilité. Le projet consiste donc à développer un système de gestion de stock incluant un module de prédiction basé sur le machine learning, capable d'anticiper les besoins de réapprovisionnement de manière plus précise, en se basant sur les ventes passées et les tendances de demande.
+Le client, Mourtaza, un grossiste en produits électroniques, souhaite optimiser la gestion de ses stocks pour réduire les ruptures et limiter le surstockage. Cela affecte directement ses coûts d'inventaire et sa rentabilité. Le projet consiste donc à développer un système de gestion de stock incluant un module de prédiction basé sur le machine learning, capable d'anticiper les besoins de réapprovisionnement de manière plus précise, en se basant sur les ventes passées et les tendances de demande.
 
 ## 2. Spécifications Fonctionnelles
 
