@@ -116,7 +116,7 @@ Tests et validation (1 mois)
  - Tests fonctionnels, tests de performance, et validation finale avec le client.
 
 Déploiement (1 mois)
- - Déploiement de la solution, formation des utilisateurs, et configuration de l’infrastructure.
+ - Déploiement du site et configuration de l’infrastructure.
 
 ## 7. Critères de Réussite
 
