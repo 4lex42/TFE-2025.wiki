@@ -10,8 +10,10 @@ Le client, Mourtaza, un grossiste en produits électroniques, souhaite optimiser
 
 Ajouter et modifier les produits :
  - Permettre l’ajout, la modification et la suppression de produits dans le stock (nom, description, référence, fournisseur, quantité disponible, seuil de réapprovisionnement).
+
 Suivi des mouvements de stock :
  - Enregistrer chaque entrée et sortie de produits pour fournir un historique de toutes les transactions. Ces informations seront utiles pour le module de prédiction.
+
 Consultation en temps réel :
  - Afficher l’état du stock en temps réel avec des indicateurs pour chaque produit (quantité disponible, statut, réapprovisionnement nécessaire).
 
@@ -19,6 +21,7 @@ Consultation en temps réel :
 
 Prévision de la demande :
  - Intégrer un modèle de machine learning pour prédire les futurs besoins de stock, basé sur les historiques de ventes et les tendances saisonnières.
+
 Alertes et recommandations :
  - Proposer des recommandations de réapprovisionnement avec des alertes lorsque les stocks approchent du seuil critique.
 
