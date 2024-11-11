@@ -107,7 +107,7 @@ Développement du backend et base de données (2 mois)
  - Création de l’API, développement de la base de données et des fonctionnalités backend.
 
 Développement de l'interface utilisateur (frontend) (1,5 mois)
- - Création de l’interface utilisateur et du tableau de bord.
+ - Création de l’interface utilisateur et du tableau de bord, remise du MVP.
 
 Développement du module de machine learning (1,5 mois)
  - Entraînement du modèle de prédiction et intégration dans le système.
